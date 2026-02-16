@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Keep a predictable baseline; Tailwind v4 uses CSS-first config. */
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
